@@ -1,0 +1,6 @@
+pyautogui
+pyperclip
+schedule
+pillow
+# 선택: locateOnScreen(..., confidence=0.9)처럼 비슷한 그림까지 찾으려면 OpenCV가 필요합니다.
+# opencv-python
